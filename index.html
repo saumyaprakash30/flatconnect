@@ -536,7 +536,7 @@
             <a class="btn btn-secondary" href="https://app.flatconnect.in/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Open the web app</a>
           </div>
         </div>
-        <p class="setup-note">Setting up for your society? <a href="#contact">Request free pilot access</a> and we'll activate it within 24 hours.</p>
+        <p class="setup-note">Sign up in the app or web app to set up your society. Need help? <a href="#contact">We'll call you</a>.</p>
       </div>
     </section>
 
@@ -662,36 +662,40 @@
         </div>
 
         <div class="form-card">
-          <h3>Get free pilot access</h3>
-          <p>Send your details and we'll get back to you within 24 hours.</p>
-          <form id="contactForm" action="https://docs.google.com/forms/d/e/1FAIpQLScFdpYsZkwfCutZBK_dmKycRe98-Ge1zXxp98oNDCxKsmzFDA/formResponse" method="POST" target="hidden_iframe" onsubmit="return submitForm()">
-            <div class="field">
-              <label for="name">Name</label>
-              <input type="text" id="name" name="entry.644101322" autocomplete="name" placeholder="Your full name">
-            </div>
-            <div class="field">
-              <label for="phone">Phone number</label>
-              <input type="tel" id="phone" name="entry.691119999" required autocomplete="tel"
-                     pattern="^(\+\d{1,2}\s?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}$"
-                     title="Enter a valid phone number, for example +91 9876543210"
-                     placeholder="+91 9876543210">
-            </div>
-            <div class="field">
-              <label for="society">Society or apartment name</label>
-              <input type="text" id="society" name="entry.255600164" placeholder="Your society or apartment name">
-            </div>
-            <div class="field">
-              <label for="flats">Pin code</label>
-              <input type="text" inputmode="numeric" id="flats" name="entry.1604381143" autocomplete="postal-code" placeholder="Pin code of your society">
-            </div>
-            <div class="field">
-              <label for="message">Anything else <span>(optional)</span></label>
-              <textarea id="message" name="entry.1009332065" rows="4" placeholder="Tell us about your society, how you manage it today, or any questions"></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary">Request pilot access</button>
+          <h3>Have a question? We'll call you</h3>
+          <p>Two quick steps. No sign-up needed here.</p>
+          <form id="contactForm" action="https://docs.google.com/forms/d/e/1FAIpQLScFdpYsZkwfCutZBK_dmKycRe98-Ge1zXxp98oNDCxKsmzFDA/formResponse" method="POST" target="hidden_iframe" onsubmit="return submitForm()" novalidate>
+            <div class="form-progress" aria-hidden="true"><span class="on"></span><span id="stepBar2"></span></div>
+            <p class="form-step-count" id="stepCount" aria-live="polite">Step 1 of 2 &middot; Your society</p>
+            <fieldset class="form-step" id="step1">
+              <legend class="sr-only">Your society</legend>
+              <div class="field">
+                <label for="society">Society or apartment name</label>
+                <input type="text" id="society" name="entry.255600164" required placeholder="e.g. Green Park Residency">
+              </div>
+              <div class="field">
+                <label for="pincode">Pin code <span>(optional)</span></label>
+                <input type="text" inputmode="numeric" id="pincode" name="entry.1604381143" autocomplete="postal-code" maxlength="6" pattern="^[1-9][0-9]{5}$" placeholder="6-digit pin code">
+              </div>
+              <button type="button" class="btn btn-primary" id="stepNext">Next</button>
+            </fieldset>
+            <fieldset class="form-step" id="step2" hidden>
+              <legend class="sr-only">Your phone number</legend>
+              <div class="field">
+                <label for="phone">Phone number</label>
+                <input type="tel" id="phone" name="entry.691119999" required autocomplete="tel"
+                       pattern="^(\+\d{1,2}\s?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}$"
+                       placeholder="+91 9876543210">
+              </div>
+              <div class="form-actions">
+                <button type="button" class="form-back" id="stepBack" aria-label="Back to society details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+                <button type="submit" class="btn btn-primary">Contact me</button>
+              </div>
+            </fieldset>
+            <p class="form-error" id="formError" role="alert"></p>
           </form>
           <div id="successMessage" class="success" role="status">
-            <strong>Request sent.</strong> We'll get back to you within 24 hours.
+            <strong>Thanks! We'll call you within 24 hours.</strong> Want to start now? <a href="#download">Download the app or open the web app</a> and sign up in a minute.
           </div>
         </div>
       </div>
@@ -739,30 +743,61 @@
     var submitted = false;
 
 
-    // Form submission handler
-    function submitForm() {
-      var phoneInput = document.getElementById('phone');
-      var phonePattern = /^(\+\d{1,2}\s?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}$/;
-      if (!phonePattern.test(phoneInput.value)) {
-        alert('Enter a valid phone number, for example +91 9876543210');
-        phoneInput.focus();
+    // Two-step contact form: society + pin code, then phone
+    (function () {
+      var step1 = document.getElementById('step1');
+      var step2 = document.getElementById('step2');
+      var count = document.getElementById('stepCount');
+      var error = document.getElementById('formError');
+      function check(id, msg) {
+        var el = document.getElementById(id);
+        el.value = el.value.trim();
+        if (el.checkValidity()) return true;
+        error.textContent = msg;
+        el.focus();
         return false;
       }
-      submitted = true;
-      setTimeout(function () {
-        document.getElementById('contactForm').style.display = 'none';
-        var success = document.getElementById('successMessage');
-        success.style.display = 'block';
-        success.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        if (typeof gtag === 'function') {
-          gtag('event', 'form_submit', {
-            'event_category': 'Contact',
-            'event_label': 'Contact Form Submission'
-          });
-        }
-      }, 1000);
-      return true;
-    }
+      document.getElementById('stepNext').addEventListener('click', function () {
+        error.textContent = '';
+        if (!check('society', 'Enter your society or apartment name.')) return;
+        if (!check('pincode', 'Enter a valid 6-digit pin code.')) return;
+        step1.hidden = true;
+        step2.hidden = false;
+        count.textContent = 'Step 2 of 2 \u00b7 Your phone';
+        document.getElementById('stepBar2').className = 'on';
+        document.getElementById('phone').focus();
+      });
+      document.getElementById('stepBack').addEventListener('click', function () {
+        error.textContent = '';
+        step2.hidden = true;
+        step1.hidden = false;
+        count.textContent = 'Step 1 of 2 \u00b7 Your society';
+        document.getElementById('stepBar2').className = '';
+      });
+      // Enter on step 1 moves to step 2 instead of submitting
+      step1.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') { e.preventDefault(); document.getElementById('stepNext').click(); }
+      });
+      window.submitForm = function () {
+        error.textContent = '';
+        if (step2.hidden) { document.getElementById('stepNext').click(); return false; }
+        if (!check('phone', 'Enter a valid phone number, for example +91 9876543210')) return false;
+        submitted = true;
+        setTimeout(function () {
+          document.getElementById('contactForm').style.display = 'none';
+          var success = document.getElementById('successMessage');
+          success.style.display = 'block';
+          success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          if (typeof gtag === 'function') {
+            gtag('event', 'form_submit', {
+              'event_category': 'Contact',
+              'event_label': 'Contact Form Submission'
+            });
+          }
+        }, 1000);
+        return true;
+      };
+    })();
   </script>
 </body>
 
