@@ -187,7 +187,7 @@ p { margin: 0; }
 }
 
 /* ---------- download ---------- */
-.get-app { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.get-app { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .platform { border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; background: var(--white); display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
 .platform p { color: var(--ink-soft); flex: 1; }
 @media (max-width: 760px) { .get-app { grid-template-columns: 1fr; } }

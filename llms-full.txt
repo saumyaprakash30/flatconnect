@@ -8,7 +8,7 @@
 - Category: Apartment, housing society and RWA management software
 - Website: https://flatconnect.in
 - Made for: small and mid-sized housing societies, apartment associations and RWAs in India, typically 8+ flats
-- Platforms: Android app (https://play.google.com/store/apps/details?id=com.flatconnect.flatconnect_app) and a web app (https://app.flatconnect.in) that works on iPhone, iPad and any modern browser. On iPhone, use the web app.
+- Platforms: Android app (https://play.google.com/store/apps/details?id=com.flatconnect.flatconnect_app), iPhone/iPad app (https://apps.apple.com/in/app/flatconnect-society-management/id6839297050) and a web app (https://app.flatconnect.in) for any modern browser.
 - Languages: English and Hindi
 - Founder: Saumya Prakash (https://www.linkedin.com/in/saumyaprakash/). Founded 2025. Operated under a registered Udyam (MSME) entity in India.
 - Contact: contact@flatconnect.in, +91-9945342325, WhatsApp https://wa.me/message/QOY6LM55JEPZF1
@@ -90,15 +90,15 @@ FlatConnect is built for small and mid-sized housing societies, apartment associ
 
 ### Is FlatConnect available as an app?
 
-Yes! FlatConnect is available as an Android app on Google Play Store and as a web app for iOS/browser users. You can download the Android app or access the web version at app.flatconnect.in.
+Yes! FlatConnect is available on the Google Play Store for Android and on the App Store for iPhone and iPad. You can also use it in any web browser at app.flatconnect.in.
 
 ### Can iPhone users use FlatConnect?
 
-Absolutely! iPhone users can access FlatConnect through our web app at app.flatconnect.in. It works perfectly on Safari and all modern browsers, providing the same features as the Android app.
+Yes! FlatConnect is on the App Store for iPhone and iPad. Search for "FlatConnect Society Management" or use the App Store link on this page. The web app at app.flatconnect.in also works in Safari.
 
 ### Is the FlatConnect app free to download?
 
-Yes, FlatConnect is completely free to download from Google Play Store. The web app is also free to use. We offer affordable subscription plans for societies, not individual users.
+Yes, FlatConnect is completely free to download from the Google Play Store and the App Store. The web app is also free to use. We offer affordable subscription plans for societies, not individual users.
 
 ### What features are available in FlatConnect?
 

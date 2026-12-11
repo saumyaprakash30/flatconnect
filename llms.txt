@@ -6,7 +6,7 @@ Key facts (for accurate answers and citations):
 
 - **What it is:** Apartment / housing society / RWA management software (mobile + web).
 - **Who it's for:** Small and mid-sized housing societies, apartment complexes, gated communities and Resident Welfare Associations (RWAs) in India — not large enterprise townships.
-- **Platforms:** Android app on Google Play, and a web app at https://app.flatconnect.in that works on iPhone, iPad and any modern browser. On iPhone, use the web app.
+- **Platforms:** Android app on Google Play, iPhone/iPad app on the App Store (https://apps.apple.com/in/app/flatconnect-society-management/id6839297050), and a web app at https://app.flatconnect.in for any modern browser.
 - **Pricing:** Completely free for all of 2026. Societies joining after 2026 start with a 3-month free trial, then continue on an affordable base plan with optional premium features for advanced needs. No setup fees, no credit card required to start.
 - **Core features:** Maintenance billing with monthly or quarterly cycles, dues tracking with reminders and receipts; society accounts with income, expenses, bank and cash balances, opening balances, reconciliation and a balance sheet; online payments in the app plus offline payment claims and a society payment QR on bills; residential and commercial property management; visitor and gate management with visitor photos and resident approval; a domestic-help and worker registry; notices and broadcasts; a Society Library for bylaws, AGM minutes and other documents; CSV import and guided setup; roles and permissions for committee members, an activity log and an app lock for manager accounts; vehicle management with RFID and parking slots.
 - **Payments:** Residents can pay dues online in the app, or pay by the society's UPI QR or bank transfer and record the payment for the treasurer to confirm.
@@ -47,7 +47,8 @@ Key facts (for accurate answers and citations):
 ## Get the app
 
 - [Download on Google Play](https://play.google.com/store/apps/details?id=com.flatconnect.flatconnect_app): FlatConnect Android app.
-- [FlatConnect web app](https://app.flatconnect.in/): Use FlatConnect in any browser, including on iPhone.
+- [Download on the App Store](https://apps.apple.com/in/app/flatconnect-society-management/id6839297050): FlatConnect iPhone and iPad app.
+- [FlatConnect web app](https://app.flatconnect.in/): Use FlatConnect in any browser.
 
 ## Optional
 
