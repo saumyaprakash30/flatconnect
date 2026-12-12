@@ -82,7 +82,7 @@ A checklist on the manager dashboard walks through each step. Help with setup is
 
 ### What is FlatConnect?
 
-FlatConnect is an app for running an apartment society or Resident Welfare Association in India. It handles maintenance billing and collection, society accounts (income, expenses, bank and cash balances, balance sheet), visitor and gate management, a domestic-help registry, notices and broadcasts, and a Society Library for important documents. It works on Android and in any web browser, including on iPhone.
+FlatConnect is an app for running an apartment society or Resident Welfare Association in India. It handles maintenance billing and collection, society accounts (income, expenses, bank and cash balances, balance sheet), visitor and gate management, a domestic-help registry, notices and broadcasts, and a Society Library for important documents. It works on Android, iPhone and iPad, and in any web browser.
 
 ### Who is FlatConnect for?
 
@@ -130,7 +130,7 @@ Yes. Residents pay maintenance directly via UPI, and the app tracks payment stat
 
 ### Is there an iPhone version?
 
-FlatConnect is available as an Android app on Google Play and as a web app at app.flatconnect.in that works on iPhone, iPad and any modern browser with the same features.
+Yes. FlatConnect is on the App Store for iPhone and iPad, and on Google Play for Android. You can also use the web app at app.flatconnect.in in any modern browser, with the same features.
 
 ### How long does it take to set up?
 
