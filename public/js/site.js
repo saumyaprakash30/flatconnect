@@ -42,3 +42,30 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 })();
+
+// Phone sticky CTA bar: show only when the hero, download and contact sections are off-screen
+(function () {
+  var bar = document.getElementById('mCta');
+  if (!bar || !('IntersectionObserver' in window)) return;
+  var visible = {};
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { visible[e.target.id] = e.isIntersecting; });
+    var any = Object.keys(visible).some(function (k) { return visible[k]; });
+    bar.classList.toggle('show', !any);
+  });
+  ['home', 'download', 'contact'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) io.observe(el);
+  });
+})();
+
+// "Show all features" toggle for long lists on phones
+document.querySelectorAll('.more-toggle').forEach(function (btn) {
+  var list = document.getElementById(btn.getAttribute('aria-controls'));
+  var label = btn.textContent;
+  btn.addEventListener('click', function () {
+    var open = list.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Show fewer' : label;
+  });
+});

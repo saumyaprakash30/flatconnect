@@ -311,7 +311,7 @@
   <link rel="stylesheet" href="public/css/site.css">
   <meta property="og:locale" content="en_IN">
 </head>
-<body>
+<body class="home">
   <a class="sr-only" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -352,6 +352,7 @@
     <header class="hero" id="home">
       <div class="wrap hero-grid">
         <div>
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Society management app, made in India</p>
           <h1>Stop managing your society on Excel, WhatsApp and paper records</h1>
           <p class="hero-lead">FlatConnect keeps maintenance dues, society accounts, visitors and notices in one app that the committee and every resident can use.</p>
           <div class="btn-row">
@@ -385,9 +386,9 @@
 
         <div class="treasurer" id="accounts">
           <div>
-            <span class="role-tag">For the treasurer</span>
+            <span class="role-tag"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></svg>For the treasurer</span>
             <h3>Collect maintenance and keep accounts the committee can trust</h3>
-            <ul class="ticks">
+            <ul class="ticks" id="treasurerList">
               <li>Maintenance bills from a plan, on monthly or quarterly cycles</li>
               <li>Dues tracking with reminders, receipts and late fees</li>
               <li>Online payments in the app, plus cash and bank payments recorded for your confirmation</li>
@@ -396,14 +397,16 @@
               <li>Advances adjusted against future dues, and corrections kept with full history</li>
               <li>Balance sheet, ledger and PDF reports ready for the AGM</li>
             </ul>
+            <button type="button" class="more-toggle" aria-expanded="false" aria-controls="treasurerList">Show all 7 features</button>
           </div>
           <img src="public/images/finance.png" width="1400" height="900" loading="lazy"
                alt="Illustration of FlatConnect society accounts: bank and cash balances, a balanced month-end check, income versus expenses chart and a balance sheet">
         </div>
 
+        <p class="roles-hint" aria-hidden="true">Swipe for the secretary, gate and residents &rarr;</p>
         <div class="roles">
           <div class="role">
-            <h3>For the secretary</h3>
+            <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11v2a1 1 0 001 1h2l5 4V6L7 10H5a1 1 0 00-1 1z"/><path d="M16 9a4 4 0 010 6M19 6.5a8 8 0 010 11"/></svg>For the secretary</h3>
             <p>Keep residents informed and records in order.</p>
             <ul class="ticks">
               <li>Notices with attachments, and broadcasts to the whole society</li>
@@ -415,7 +418,7 @@
             </ul>
           </div>
           <div class="role">
-            <h3>At the gate</h3>
+            <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>At the gate</h3>
             <p>Know who comes in, and let residents decide.</p>
             <ul class="ticks">
               <li>Entry and exit log with timestamps</li>
@@ -427,7 +430,7 @@
             </ul>
           </div>
           <div class="role">
-            <h3>For residents</h3>
+            <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg>For residents</h3>
             <p>Everything about their home, on their phone.</p>
             <ul class="ticks">
               <li>See dues and pay online, with instant receipts</li>
@@ -451,19 +454,19 @@
         </div>
         <div class="trust-list">
           <div>
-            <h3>Roles and permissions</h3>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0112 0M17 11l2 2 3-4"/></svg><h3>Roles and permissions</h3>
             <p>Give each committee member access to exactly what their role needs.</p>
           </div>
           <div>
-            <h3>Activity log</h3>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="17" r="3"/><path d="M18 15.5V17l1 .8"/></svg><h3>Activity log</h3>
             <p>Authorised managers can review important admin actions and who made them.</p>
           </div>
           <div>
-            <h3>App lock for managers</h3>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3M12 14v2"/></svg><h3>App lock for managers</h3>
             <p>An extra lock on manager accounts, on top of the usual login.</p>
           </div>
           <div>
-            <h3>Records that don't get lost</h3>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4.5 4.5 0 01-.5-9A6 6 0 0118 8a4.5 4.5 0 01-1 10z"/><path d="M9.5 13.5l2 2 3.5-4"/></svg><h3>Records that don't get lost</h3>
             <p>Collections, expenses and documents are stored in the cloud, not in a register or a spreadsheet.</p>
           </div>
         </div>
@@ -678,7 +681,7 @@
             </li>
           </ul>
           <div class="qr">
-            <img src="public/whatsappContact.png" alt="WhatsApp QR code for FlatConnect support" width="1007" height="1121" loading="lazy">
+            <img src="public/whatsappContact.png" alt="WhatsApp QR code for FlatConnect support" width="1007" height="1121" loading="lazy" decoding="async">
             <span>Scan to message us on WhatsApp</span>
           </div>
         </div>
@@ -724,6 +727,11 @@
     </section>
   </main>
 
+  <div class="m-cta" id="mCta" aria-label="Quick actions">
+    <a class="btn btn-primary" href="#download">Get started free</a>
+    <a class="m-cta-wa" href="https://wa.me/message/QOY6LM55JEPZF1" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" onclick="typeof gtag==='function'&&gtag('event','conversion_event_contact',{method:'whatsapp_bar'})"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1112 20a8 8 0 01-4.1-1.1z"/></svg></a>
+  </div>
+
   <footer class="site-footer">
     <div class="wrap">
       <div class="foot-grid">
@@ -757,14 +765,12 @@
   </footer>
 
   <script src="public/js/site.js"></script>
+  <script>var submitted = false;</script>
 
   <!-- Hidden iframe for form submission -->
   <iframe name="hidden_iframe" id="hidden_iframe" title="Form submission" style="display:none;" onload="if(submitted){window.location='#contact';}"></iframe>
 
   <script>
-    var submitted = false;
-
-
     // Two-step contact form: society + pin code, then phone
     (function () {
       var step1 = document.getElementById('step1');
