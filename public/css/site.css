@@ -196,6 +196,15 @@ p { margin: 0; }
 .platform p { color: var(--ink-soft); flex: 1; }
 @media (max-width: 760px) { .get-app { grid-template-columns: 1fr; } }
 
+/* ---------- reviews ---------- */
+.reviews { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.review { margin: 0; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; background: var(--white); display: flex; flex-direction: column; gap: 14px; box-shadow: 0 10px 30px rgba(22, 50, 58, 0.06); }
+.review .stars { color: var(--marigold); letter-spacing: 2px; font-size: 1.1rem; }
+.review blockquote { margin: 0; flex: 1; color: var(--ink); font-size: 1.05rem; line-height: 1.55; }
+.review figcaption { display: flex; flex-direction: column; gap: 2px; font-size: .95rem; }
+.review figcaption span { color: var(--ink-soft); }
+@media (max-width: 900px) { .reviews { grid-template-columns: 1fr; } }
+
 /* ---------- founder ---------- */
 .founder { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 56px; }
 .founder-note p { color: var(--ink-soft); font-size: 1.1rem; }
